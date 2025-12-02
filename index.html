@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>MANASADEVI — Web Developer</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Dark Mode Toggle -->
+  <button class="theme-toggle" id="themeToggle">🌙</button>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">MANA<span>SADEVI</span></a>
+
+      <button id="nav-toggle" class="nav-toggle">☰</button>
+
+      <nav id="navbar" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn-outline" href="resume.pdf" download>Download Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <h1>Hi — I'm <span class="accent">MANASADEVI</span></h1>
+
+      <p class="lead">
+        Web Developer creating responsive, fast, clean and beautiful web experiences.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn-primary" href="#projects">View Projects</a>
+        <a class="btn-ghost" href="#contact">Contact Me</a>
+      </div>
+
+      <ul class="mini-stats">
+        <li><strong>5</strong><span>Projects</span></li>
+        <li><strong>2+</strong><span>Years Experience</span></li>
+        <li><strong>Available</strong><span>For Hire</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <h2>About Me</h2>
+    <div class="about-grid">
+
+      <div>
+        <p>
+          I’m a web developer who enjoys building clean UI and delightful experiences.
+          My work focuses on responsive design, animations and modern user interfaces.
+        </p>
+        <p><strong>Available for internships and junior roles.</strong></p>
+
+        <a class="btn-outline" href="resume.pdf" download>Download Resume</a>
+      </div>
+
+      <div class="about-details">
+        <ul>
+          <li><strong>Name:</strong> MANASADEVI</li>
+          <li><strong>Email:</strong> <a href="mailto:2024ad0301@svce.ac.in">2024ad0301@svce.ac.in</a></li>
+          <li><strong>Education:</strong> B.Tech AI & DS</li>
+          <li><strong>Interests:</strong> UI/UX, Frontend, Creative Coding</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section container skills">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card glow">
+        <h3>Frontend</h3>
+        <p>HTML, CSS, JavaScript, Responsive Design</p>
+      </div>
+
+      <div class="skill-card glow">
+        <h3>Tools</h3>
+        <p>Git, VS Code, React (Basics)</p>
+      </div>
+
+      <div class="skill-card glow">
+        <h3>Other</h3>
+        <p>SEO, UI Design, Performance Optimization</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section container projects">
+    <h2>Selected Projects</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card fade">
+       
+        <div class="project-body">
+          <h3>JAVA PROJECT</h3>
+          <p>A MODULAR APPLICATION BUILT WITH OOP.</p>
+          <p class="tech">Tech:java,c++</p>
+
+          <div class="project-links">
+            <a href="#" target="_blank">Code</a>
+            <a href="#" target="_blank">Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card fade">
+        
+        <div class="project-body">
+          <h3>A Simple Website</h3>
+          <p>Creative website using HTML basics</p>
+          <p class="tech">Tech: HTML • CSS • JS</p>
+
+          <div class="project-links">
+            <a href="#" target="_blank">Code</a>
+            <a href="#" target="_blank">Live</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section container contact">
+    <h2>Contact</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Want to collaborate or hire me? Feel free to reach out!</p>
+
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:2024ad0301@svce.ac.in">2024ad0301@svce.ac.in</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/manasa-devi-r-871b37327?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">Your Profile</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/manasadevi06" target="_blank">github.com</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form">
+        <label>
+          <span>Name</span>
+          <input type="text" required />
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" required />
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea rows="6" required></textarea>
+        </label>
+
+        <button class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> MANASADEVI — Portfolio Website</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
